@@ -1,5 +1,6 @@
 ### MainActivity.java
 * 시작화면
+* RecordVideoActivity 를 시작시킨다.
 
 ### RecordVideoActivity.java
 * 실질적인 메인화면, 
